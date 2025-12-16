@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<!-- Simple Navigation -->
+<div>
+    <h2>
+        <a href="#home">Home</a> |
+        <a href="#about">About Me</a>
+    </h2>
+</div>
+
+<!-- Theme Toggle Button -->
+<div style="text-align: center; margin: 10px 0;">
+    <button id="themeBtn">Toggle Dark Mode</button>
+</div>
+
+<hr>
+<!-- 2-Column Layout -->
+<table>
+    <tr>
+        <!-- LEFT COLUMN -->
+        <td>
+            <div id="home">
+                <img src="C:\Users\User\Downloads\wmremove-transformed.jpeg" alt="Profile Image"><br><br>
+                <h2>Gabriel Laboriante</h2>
+                <span id="jobTitle">Student</span>
+                <br><br>
+                <button id="editJobBtn">Edit Job Title</button>
+                <br><br>
+                <!-- Greeting based on time -->
+                <h3 id="greeting"></h3>
+            </div>
+            <hr>
+            <div>
+                <h3>Contact</h3>
+                <p>Email: gabriel.laboriante@gmail.com</p>
+                <p>Phone: 09162300266</p>
+                <p>Address: Quezon City</p>
+            </div>
+            <hr>
+            <div>
+                <h3>Skills</h3>
+                <button id="toggleSkillsBtn">Hide Skills</button>
+                <div id="skillsSection">
+                    <dl>
+                        <dt>Frontend</dt>
+                        <dd>HTML</dd>
+                        <dd>CSS</dd>
+                        <dt>Backend</dt>
+                        <dd>Python</dd>
+                    </dl>
+                </div>
+            </div>
+        </td>
+        <!-- RIGHT COLUMN -->
+        <td>
+            <div id="about">
+                <h2>About Me</h2>
+                <p>I am Gabriel Laboriante, a student studying at National University Fairview and currently pursuing my studies in web development and programming. I have a interest in learning modern proggraming and improving my skills through practice and projects. My goal is to build a solid foundation in both frontend and backend development as I prepare for a future career in the tech industry.</p>
+            </div>
+            <hr>
+            <div>
+                <h2>Message Me</h2>
+                <form action="submit" method="post" onsubmit="return validateForm()">
+                    <p>
+                        Name:<br><input type="text" id="nameField" name="name">
+                    </p>
+                    <p>
+                        Email:<br><input type="email" id="emailField" name="email">
+                    </p>
+                    <p>
+                        Message:<br>
+                        <textarea id="msgBox" name="message" maxlength="200" rows="5"></textarea>
+                        <br>
+                        <small>Characters left: <span id="counter">200</span></small>
+                    </p>
+                    <p>
+                        <input type="submit" value="Send">
+                    </p>
+                </form>
+            </div>
+        </td>
+    </tr>
+</table>
+<hr>
+<!-- FOOTER -->
+<div>
+    <p><strong>WebProg - Web Programming 2025</strong></p>
+    <p id="dateDisplay"></p>
+</div>
+</body>
+</html>

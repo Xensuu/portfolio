@@ -1,0 +1,248 @@
+/* Body styling */
+body {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark Mode Styling */
+body.dark-mode {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+body.dark-mode table {
+  background-color: #1a1a1a;
+}
+
+body.dark-mode h2,
+body.dark-mode h3 {
+  color: #ffffff;
+}
+
+body.dark-mode p {
+  color: #cccccc;
+}
+
+body.dark-mode span {
+  color: #cccccc;
+}
+
+body.dark-mode dl {
+  background-color: #2a2a2a;
+  border-left-color: #5dade2;
+}
+
+body.dark-mode dt {
+  color: #ffffff;
+}
+
+body.dark-mode dd {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+body.dark-mode form input[type="text"],
+body.dark-mode form input[type="email"],
+body.dark-mode form textarea {
+  background-color: #2a2a2a;
+  color: #e0e0e0;
+  border-color: #444;
+}
+
+body.dark-mode form input[type="submit"] {
+  background-color: #8b6b6b;
+  color: #ffffff;
+}
+
+body.dark-mode form input[type="submit"]:hover {
+  background-color: #333;
+}
+
+body.dark-mode hr {
+  border-color: #444;
+}
+
+body.dark-mode button {
+  background-color: #444;
+  color: #ffffff;
+  border: 1px solid #666;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+body.dark-mode button:hover {
+  background-color: #555;
+}
+
+body.dark-mode #home img {
+  border-color: #666;
+}
+
+body.dark-mode a {
+  color: #5dade2;
+}
+
+body.dark-mode a:hover {
+  color: #85c1e9;
+}
+
+/* Dark mode - Contact section email link */
+body.dark-mode div p {
+  color: #cccccc;
+}
+
+/* Dark mode - Form labels */
+body.dark-mode form p {
+  color: #e0e0e0;
+}
+
+body.dark-mode small {
+  color: #aaaaaa;
+}
+
+/* Header/Navigation */
+body > div:first-of-type h2 {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin: 0;
+}
+
+body > div:first-of-type h2 a {
+  color: white;
+  text-decoration: none;
+}
+
+body > div:first-of-type h2 a:hover {
+  text-decoration: underline;
+}
+
+/* Dark mode header */
+body.dark-mode > div:first-of-type h2 {
+  background-color: #2a2a2a;
+  color: white;
+}
+
+body.dark-mode > div:first-of-type h2 a {
+  color: white;
+}
+
+/* Profile Picture */
+#home img {
+  border: 3px solid #333;
+  max-width: 200px;
+}
+
+#home {
+  text-align: center;
+}
+
+/* Contact Section - target by h3 heading */
+h3 + p {
+  margin: 10px 0;
+  padding: 8px;
+  color: #34495e;
+  font-size: 15px;
+}
+
+/* Skills Section */
+dl {
+  background-color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 4px solid #3498db;
+}
+
+dt {
+  color: #1d1f21;
+  font-weight: bold;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+dt:first-child {
+  margin-top: 0;
+}
+
+dd {
+  margin-left: 20px;
+  padding: 5px 10px;
+  background-color: white;
+  margin-bottom: 5px;
+  border-radius: 5px;
+}
+
+/* About Me Section */
+#about dt,
+#about p {
+  line-height: 1.8;
+  text-align: justify;
+  margin: 15px 0;
+  color: #555;
+}
+
+/* Dark mode - About Me section */
+body.dark-mode #about dt,
+body.dark-mode #about p {
+  color: #cccccc;
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-spacing: 20px;
+}
+
+td {
+  vertical-align: top;
+}
+
+/* Message Form */
+form input[type="text"],
+form input[type="email"],
+form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #bdc3c7;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form textarea:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+form input[type="submit"] {
+  width: 100%;
+  padding: 12px 15px;
+  background-color: #cc9f9f;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  box-sizing: border-box;
+}
+
+form input[type="submit"]:hover {
+  background-color: #000000;
+  color: white;
+}
+
+/* Footer */
+body > div:last-of-type {
+  text-align: center;
+  margin-top: 20px;
+}
